@@ -109,8 +109,12 @@ Modelo en estrella: una tabla de hechos (`Dengue`) conectada a tres dimensiones,
 
 ## 👤 Autor
 
-**David Ramírez** · [LinkedIn](https://www.linkedin.com/in/david-ramirez-7612752bb) · [GitHub](https://github.com/ramirezdavidge)
+**David Ramírez**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-ramirez-7612752bb)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramirezdavidge)
 
 ---
 ⭐ Si te resultó útil, deja una estrella al repositorio.
+
 
