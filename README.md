@@ -96,7 +96,7 @@ Modelo en estrella: una tabla de hechos (`Dengue`) conectada a tres dimensiones,
 
 ```
 ├── dash_dengue.pbix        # Dashboard de Power BI
-├── data/                   # (aquí va el CSV descargado, no se sube)
+├── data/                   # (aquí va el CSV descargado)
 ├── img/                    # Capturas del dashboard y modelo de datos
 └── README.md
 ```
